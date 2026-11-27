@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="estud.io — organiza estudios, materiales, tests y rutinas. Origen HTTPS del canal Android."
+    />
+    <meta name="theme-color" content="#4285f4" />
+    <title>estud.io</title>
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="/">estud.io</a>
+        <nav class="topbar__nav" aria-label="Enlaces">
+          <a class="topbar__hide-sm" href="/privacidad/">Privacidad</a>
+          <a class="topbar__hide-sm" href="/eliminar-cuenta/">Eliminar cuenta</a>
+          <a href="/stud.io_Distribution/">Abrir app</a>
+        </nav>
+      </header>
+
+      <main class="shell__main shell__main--center">
+        <section class="panel panel--hero">
+          <h1 class="panel__title">estud.io</h1>
+          <p class="panel__lead">
+            Organiza tus estudios, guarda temarios, PDFs y resúmenes, estudia,
+            haz tests y lleva tus rutinas (también gimnasio, comidas y más, en
+            marcha). Abre la app para sincronizar y gestionar tu cuenta.
+          </p>
+          <div class="actions">
+            <a class="btn btn--block" href="/stud.io_Distribution/">Abrir estud.io</a>
+            <a class="btn btn--secondary btn--block" href="/privacidad/"
+              >Política de privacidad</a
+            >
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p class="footer__copy">© <span id="y"></span> Santana Olmo</p>
+      </footer>
+    </div>
+    <script>
+      document.getElementById('y').textContent = String(new Date().getFullYear())
+    </script>
+  </body>
+</html>
